@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  margin: 0;
+  padding: 20px;
+}
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+.grid {
+  display: grid;
+  gap: 15px;
+}
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.bar {
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 5px;
+}
+.fill {
+  height: 8px;
+  background: #3b82f6;
+  border-radius: 5px;
+}
